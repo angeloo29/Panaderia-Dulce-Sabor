@@ -1,0 +1,318 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #432719;
+}
+
+/* Encabezado */
+header {
+    background-color: #fff3e5;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+header img {
+    width: 170px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #682f1c;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd9b3;
+}
+
+/* Contenido principal */
+main {
+    background:
+        linear-gradient(rgba(50, 25, 12, 0.45), rgba(50, 25, 12, 0.45)),
+        url("imagenes/panaderia.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 380px;
+}
+
+main h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+main a {
+    display: inline-block;
+    background-color: #f3c7a4;
+    color: #542817;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+main a:hover {
+    background-color: white;
+}
+/* Productos destacados */
+.productos-destacados {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+.productos-destacados h2 {
+    color: #682f1c;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.producto {
+    background-color: white;
+    border: 1px solid #ead8c8;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.producto h3 {
+    color: #682f1c;
+    margin: 15px 0 8px;
+    font-size: 19px;
+}
+
+.producto p {
+    color: #76533f;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .contenedor-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .contenedor-productos {
+        grid-template-columns: 1fr;
+    }
+}
+/* Página Nosotros */
+.nosotros {
+    background-color: #fff8f0;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.nosotros h2 {
+    color: #682f1c;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 25px 0 15px;
+}
+
+.nosotros p {
+    color: #76533f;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+/* Diseño de la página Nosotros */
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    text-align: left;
+}
+
+.historia img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.historia h2 {
+    margin-top: 0;
+}
+
+.historia p {
+    line-height: 1.7;
+}
+
+.mision-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.mision-vision div {
+    padding: 20px;
+    border-right: 1px solid #ead8c8;
+}
+
+.mision-vision h2 {
+    margin-top: 0;
+}
+
+.mision-vision p {
+    line-height: 1.7;
+}
+
+.mensaje-final {
+    background-color: #f8dedc;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 1000px;
+    margin: 35px auto 0;
+}
+
+.mensaje-final p {
+    color: #682f1c;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .historia,
+    .mision-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .mision-vision div {
+        border-right: none;
+        border-bottom: 1px solid #ead8c8;
+    }
+}
+/* Diseño de la página Contacto */
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.informacion-contacto,
+.formulario-contacto {
+    background-color: #fff3e5;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.contacto h2 {
+    color: #682f1c;
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.informacion-contacto p {
+    color: #76533f;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.formulario-contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-contacto label {
+    color: #432719;
+    font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 12px;
+    border: 1px solid #d8bda8;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-contacto button {
+    background-color: #682f1c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario-contacto button:hover {
+    background-color: #8b4930;
+}
+
+@media (max-width: 768px) {
+    .contacto {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
